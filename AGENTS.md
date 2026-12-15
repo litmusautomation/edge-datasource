@@ -21,6 +21,7 @@ Grafana datasource plugin for Litmus Edge that enables real-time data streaming 
 - **Unit tests:** `npm run test:ci`
 - **Backend tests:** `mage test`
 - **E2E tests:** `npm run e2e` (first run: `npm run e2e:install`)
+- **Browser checks:** explore plugin UI changes in a running Grafana (`npm run server`) with [agent-browser](https://github.com/vercel-labs/agent-browser) (`agent-browser skills get core`). The e2e suite stays on Playwright because it uses `@grafana/plugin-e2e`, which has no agent-browser equivalent; do not add other Playwright tests.
 - **Stop Grafana:** `npm run down`
 
 ## Important Codebase Rules
